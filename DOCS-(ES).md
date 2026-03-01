@@ -7,7 +7,7 @@
 **TecniBus** es un sistema móvil de gestión de transporte escolar desarrollado con React Native y Supabase. Permite el seguimiento en tiempo real de las busetas, gestión de asistencias y coordinación entre los tres actores del sistema: administrador institucional, choferes y padres de familia.
 
 | Atributo                    | Valor                                                    |
-| --------------------------- | -------------------------------------------------------- | --- |
+| --------------------------- | -------------------------------------------------------- | 
 | **Plataforma**              | iOS y Android (Expo Go / APK)                            |
 | **Framework**               | React Native + Expo SDK 54.0.33                          |
 | **Lenguaje**                | TypeScript ~5.9.2 (strict mode, sin `any`)               |
@@ -19,7 +19,7 @@
 | **GPS**                     | expo-location ~19.0.8                                    |
 | **Notificaciones**          | expo-notifications ~0.32.16                              |
 | **Cache / Estado servidor** | @tanstack/react-query ^5.90.21 (admin screens)           |
-| **Contexto académico**      | Predefensa — Febrero 2026                                |     |
+| **Contexto académico**      | Predefensa — Febrero 2026                                |     
 
 ---
 
